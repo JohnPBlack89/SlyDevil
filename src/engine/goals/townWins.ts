@@ -5,7 +5,7 @@ import { devil } from "../roles/devil.js";
 export const townWins = {
 	name: "Town Wins",
 	met: function (room: Room) {
-		for (var player of room.players)
+		for (const player of room.players)
 			if ((player.role.name = devil.name)) return false;
 		return true;
 	},

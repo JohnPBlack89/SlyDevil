@@ -113,6 +113,6 @@ export class Room {
 		this._states.push(dead);
 	}
 	checkWinners() {
-		for (var goal of this._goals) if (goal.met(this)) this.endGame();
+		for (const goal of this._goals) if (goal.met(this)) this.endGame();
 	}
 }

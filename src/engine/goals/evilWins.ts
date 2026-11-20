@@ -7,7 +7,7 @@ import { evil } from "../teams/evil.js";
 export const evilWins = {
 	name: "Evil Wins",
 	met: function (room: Room) {
-		var evilCount = room.players.filter(
+		const evilCount = room.players.filter(
 			(player: Player) =>
 				player.role.teams.findIndex((t: Team) => (t.name = evil.name)) != 0,
 		).length;

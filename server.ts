@@ -3,11 +3,11 @@ import { readFile } from "node:fs/promises";
 
 // Only these URLs can be served. Both home-page URLs load the same HTML file.
 const files: Record<string, string> = {
-	"/": "../index.html",
-	"/index.html": "../index.html",
-	"/src/app.js": "src/app.js",
-	"/src/engine.js": "src/engine.js",
-	"/src/style.css": "../src/style.css",
+	"/": "./index.html",
+	"/index.html": "./index.html",
+	"/src/app.js": "./src/app.js",
+	"/src/engine.js": "./src/engine.js",
+	"/src/style.css": "./src/style.css",
 };
 
 // Tell the browser how to interpret each kind of file.

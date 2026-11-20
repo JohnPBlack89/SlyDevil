@@ -1,22 +1,18 @@
-# Compile and test with development dependencies; ship only runtime files.
-FROM node:22-alpine AS tested
+FROM node:24-bookworm-slim AS build
 WORKDIR /app
+
 COPY package.json package-lock.json ./
 RUN npm ci
-COPY tsconfig.json server.ts ./
+
+COPY app.json tsconfig.json ./
+COPY assets/ ./assets/
 COPY src/ ./src/
 RUN npm test
+RUN npx expo export --platform web
 
-FROM node:22-alpine AS runtime
-WORKDIR /app
-ENV NODE_ENV=production
-ENV HOST=0.0.0.0
+FROM caddy:2-alpine
+COPY --from=build /app/dist/ /srv/
+COPY Caddyfile /etc/caddy/Caddyfile
+
 ENV PORT=3000
-COPY --from=tested --chown=node:node /app/package.json ./
-COPY --from=tested --chown=node:node /app/dist/server.js ./dist/server.js
-COPY --from=tested --chown=node:node /app/dist/src/ ./dist/src/
-COPY --chown=node:node index.html ./
-COPY --chown=node:node src/style.css ./src/
-USER node
 EXPOSE 3000
-CMD ["node", "dist/server.js"]
