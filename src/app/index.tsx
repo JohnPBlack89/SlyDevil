@@ -1,7 +1,7 @@
-import { View } from "react-native";
-import { NavigationButton } from "@/components/navigation-button";
 import { JoinRoomForm } from "@/components/join-room-form";
+import { NavigationButton } from "@/components/navigation-button";
 import { Copy, Panel, Screen, ui } from "@/components/screen-ui";
+import { View } from "react-native";
 
 export default function HomeScreen() {
 	return (

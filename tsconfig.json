@@ -5,7 +5,9 @@
 		"types": ["node"],
 		"paths": {
 			"@/*": ["./src/*"],
-			"@/assets/*": ["./assets/*"]
+			"@/assets/*": ["./assets/*"],
+			// React Native 0.86.3 declarations import internal types that its package exports omit.
+			"react-native/types/*": ["./node_modules/react-native/types/*"]
 		}
 	},
 	"include": [

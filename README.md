@@ -13,6 +13,28 @@ In the output, you'll find options to open the app in a
 
 // ESLint for linting ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
 
+// Docker Local
+Start Docker Desktop
+
+// Docker Login
+`docker login`
+
+// Docker Build Locally
+`docker buildx build -t sly-devil:local .`
+
+// Docker Run Locally
+`docker run --rm -p 127.0.0.1:3000:3000 sly-devil:local`
+
+// Docker Local Update
+`.\scripts\publish.ps1 -DockerUsername johnpblack89 -Push`
+
+// Update Render
+`$env:RENDER_DEPLOY_HOOK_URL = <Render Deploy Hook URL can be found under Settings:Deploy Hook>`
+`.\scripts\publish.ps1 -DockerUsername johnpblack89 -Push -Deploy`
+
+// Deploy Docker updates via render
+Manual Deploy > Deploy latest reference
+
 // install dev tools
 `npm ci`
 
