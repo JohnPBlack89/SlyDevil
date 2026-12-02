@@ -1,3 +1,5 @@
+Run lint and typecheck before declaring any task done.
+
 ## First multiplayer milestone
 
 - [ ] Two players on separate devices can join the same room and see the lobby update.
@@ -5,7 +7,7 @@
 Get this working before implementing the full multiplayer game. It depends on
 the frontend lobby, backend room/session handling, and synchronized updates.
 
-## 1. Organize the project
+// 1. Organize the project
 
 ## 2. Build the Expo frontend
 
