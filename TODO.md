@@ -12,7 +12,6 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 ## 2. Build the Expo frontend
 
 - [ ] Add private role, night action, voting, and results screens.
-- [ ] Test layouts and accessibility in browsers and on phones.
 
 ## 3. Create the multiplayer backend
 

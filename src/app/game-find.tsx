@@ -1,4 +1,4 @@
-import { JoinRoomForm } from "@/components/join-room-form";
+import { JoinRoomForm } from "@/components/lobby/join-room-form";
 import { NavigationButton } from "@/components/navigation-button";
 import { Screen } from "@/components/screen-ui";
 
