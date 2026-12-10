@@ -1,4 +1,6 @@
-﻿import {
+﻿import CreateGame from "@/components/lobby/create-game";
+import GameFind from "@/components/lobby/game-find";
+import {
 	previewPlayers,
 	useRoomPreview,
 } from "@/components/lobby/room-preview";
@@ -13,11 +15,13 @@ import {
 	ui,
 } from "@/components/screen-ui";
 import * as Linking from "expo-linking";
+import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { Platform, Share, View } from "react-native";
 
 export default function GameLobbyScreen() {
 	const { room } = useRoomPreview();
+	const { panel } = useLocalSearchParams<{ panel?: string }>();
 	const [ready, setReady] = useState(true);
 	const [message, setMessage] = useState("");
 	// Riley's pending readiness is the illustrative waiting state in the wireframe.
@@ -48,6 +52,7 @@ export default function GameLobbyScreen() {
 				room.name + (room.host ? " · You are the host" : " · You are a guest")
 			}
 		>
+			panel === "create" ? <CreateGame /> : <GameFind />;
 			<Panel>
 				<Copy style={ui.label}>ROOM CODE</Copy>
 				<Copy selectable style={ui.code}>

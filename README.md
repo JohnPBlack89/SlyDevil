@@ -56,7 +56,7 @@ npx expo-doctor             # diagnose dependency and config issues
 npx expo install --fix      # fix incompatible package versions
 
 npm ci                      # install dev tools
-npm start                   # run app locally (port:3000)
+npm start                   # run app locally (port:3000) THIS REGENERATES THE ROUTES!!!
 npm test
 npm run typecheck           # check types without generating files
 npm run build

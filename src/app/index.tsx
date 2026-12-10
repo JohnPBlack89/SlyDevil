@@ -16,7 +16,9 @@ export default function HomeScreen() {
 					secret.
 				</Copy>
 			</Panel>
-			<NavigationButton href="/game-create">Create a room →</NavigationButton>
+			<NavigationButton href="/lobby?panel=create">
+				Create a room →
+			</NavigationButton>
 			<JoinRoomForm />
 			<View style={ui.row}>
 				<NavigationButton
