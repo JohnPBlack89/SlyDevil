@@ -96,7 +96,7 @@ export default function GameRoomScreen() {
 				<Panel>
 					<Copy heading>Leave this game?</Copy>
 					<Copy>You can return to the sample lobby.</Copy>
-					<NavigationButton href="/game-lobby" variant="secondary" replace>
+					<NavigationButton href="/" variant="secondary" replace>
 						Leave game
 					</NavigationButton>
 					<ActionButton variant="text" onPress={() => setLeaving(false)}>
@@ -108,7 +108,7 @@ export default function GameRoomScreen() {
 				Night phase swaps voting for your private action. Live chat and game
 				actions are not connected yet.
 			</Notice>
-			<NavigationButton href="/game-end" variant="secondary">
+			<NavigationButton href="/game?panel=end" variant="secondary">
 				Preview game over
 			</NavigationButton>
 		</Screen>

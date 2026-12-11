@@ -33,7 +33,7 @@ export default function GameCreateScreen() {
 			return;
 		}
 		setRoom({ ...room, name: name.trim(), maxPlayers, visibility, host: true });
-		router.replace("/game-lobby");
+		router.replace("/game");
 	}
 	return (
 		<Screen
@@ -85,7 +85,7 @@ export default function GameCreateScreen() {
 					? "Save settings & return to lobby"
 					: "Create room & enter lobby →"}
 			</ActionButton>
-			<NavigationButton href={editing ? "/game-lobby" : "/"} variant="text">
+			<NavigationButton href={editing ? "/lobby" : "/"} variant="text">
 				{editing ? "Cancel" : "Back to home"}
 			</NavigationButton>
 			<Notice>

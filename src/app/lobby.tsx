@@ -1,5 +1,5 @@
 ﻿import CreateGame from "@/components/lobby/create-game";
-import GameFind from "@/components/lobby/game-find";
+import GameFind from "@/components/lobby/find";
 import {
 	previewPlayers,
 	useRoomPreview,
@@ -111,7 +111,7 @@ export default function GameLobbyScreen() {
 				{ready ? "✓ You are ready" : "Mark yourself ready"}
 			</ActionButton>
 			{room.host ? (
-				<NavigationButton href="/game-room" disabled={!allReady}>
+				<NavigationButton href="/game?panel=start" disabled={!allReady}>
 					Start game
 				</NavigationButton>
 			) : (
@@ -120,7 +120,7 @@ export default function GameLobbyScreen() {
 			<View style={ui.row}>
 				{room.host && (
 					<NavigationButton
-						href={{ pathname: "/game-create", params: { edit: "true" } }}
+						href={{ pathname: "/game", params: { edit: "true" } }}
 						variant="text"
 						style={ui.split}
 					>
@@ -137,7 +137,7 @@ export default function GameLobbyScreen() {
 					These players illustrate the waiting state. Live readiness and
 					multiplayer are not connected yet.
 				</Notice>
-				<NavigationButton href="/game-room" variant="secondary">
+				<NavigationButton href="/game" variant="secondary">
 					Preview game screen
 				</NavigationButton>
 			</Panel>

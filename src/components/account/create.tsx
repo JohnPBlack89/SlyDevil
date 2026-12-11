@@ -94,7 +94,7 @@ export default function SignUpScreen() {
 			/>
 			{message ? <Notice error={error}>{message}</Notice> : null}
 			<ActionButton onPress={submit}>Create account →</ActionButton>
-			<NavigationButton href="/account-login" variant="text">
+			<NavigationButton href="/account?panel=login" variant="text">
 				Already have an account? Log in
 			</NavigationButton>
 			<NavigationButton href="/" variant="secondary">

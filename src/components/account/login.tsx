@@ -76,7 +76,7 @@ export default function LoginScreen() {
 			</View>
 			{message ? <Notice error={error}>{message}</Notice> : null}
 			<ActionButton onPress={submit}>Log in →</ActionButton>
-			<NavigationButton href="/account-create" variant="text">
+			<NavigationButton href="/account?panel=create" variant="text">
 				New here? Create an account
 			</NavigationButton>
 			<NavigationButton href="/" variant="secondary">
@@ -85,7 +85,7 @@ export default function LoginScreen() {
 			<Notice>
 				Account preview. Sign-in and Remember me are not connected yet.
 			</Notice>
-			<NavigationButton href="/account-view" variant="text">
+			<NavigationButton href="/account?panel=view" variant="text">
 				Preview account screen
 			</NavigationButton>
 		</Screen>

@@ -22,14 +22,14 @@ export default function HomeScreen() {
 			<JoinRoomForm />
 			<View style={ui.row}>
 				<NavigationButton
-					href="/account-login"
+					href="/account?panel=login"
 					variant="secondary"
 					style={ui.split}
 				>
 					Log in
 				</NavigationButton>
 				<NavigationButton
-					href="/account-create"
+					href="/account?panel=create"
 					variant="secondary"
 					style={ui.split}
 				>
@@ -42,7 +42,7 @@ export default function HomeScreen() {
 					1. Invite friends{"\n"}2. Lie, manipulate, connive {"\n"}3. Win
 				</Copy>
 			</Panel>
-			<NavigationButton href="/game-find" variant="secondary">
+			<NavigationButton href="/lobby?panel=find" variant="secondary">
 				Find Room
 			</NavigationButton>
 		</Screen>

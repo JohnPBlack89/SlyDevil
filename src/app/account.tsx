@@ -46,9 +46,11 @@ export default function AccountViewScreen() {
 				Save display name
 			</ActionButton>
 			{message ? <Notice error={!name.trim()}>{message}</Notice> : null}
-			<NavigationButton href="/game-create">Create a room</NavigationButton>
-			<NavigationButton href="/game-find" variant="secondary">
-				Join a room
+			<NavigationButton href="/lobby?panel=create">
+				Create a room
+			</NavigationButton>
+			<NavigationButton href="/lobby?panel=find" variant="secondary">
+				Find a room
 			</NavigationButton>
 			<NavigationButton href="/" variant="text">
 				Back to home

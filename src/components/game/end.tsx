@@ -30,7 +30,7 @@ export default function GameEndScreen() {
 				))}
 			</View>
 			<Copy muted>Rematch keeps this room and its players.</Copy>
-			<NavigationButton href="/game-lobby" replace>
+			<NavigationButton href="/lobby" replace>
 				Return to lobby for rematch →
 			</NavigationButton>
 			<NavigationButton href="/" variant="secondary" replace>
