@@ -1,8 +1,8 @@
-import { Spacing } from "./spacing";
 import { StyleSheet } from "react-native";
+import { Spacing } from "./spacing";
 
 export const LinkButton = StyleSheet.create({
-	linkButton: {
+	primary: {
 		flexDirection: "row",
 		paddingHorizontal: Spacing.four,
 		paddingVertical: Spacing.two,
@@ -10,5 +10,8 @@ export const LinkButton = StyleSheet.create({
 		justifyContent: "center",
 		gap: Spacing.one,
 		alignItems: "center",
+	},
+	pressed: {
+		opacity: 0.7,
 	},
 });
