@@ -1,5 +1,5 @@
 import { Link, type Href } from "expo-router";
-import { ActionButton, type ActionButtonProps } from "@/components/screen-ui";
+import { ActionButton, ActionButtonProps } from "./ui/action-button";
 
 export type NavigationButtonProps = Omit<ActionButtonProps, "onPress"> & {
 	href: Href;

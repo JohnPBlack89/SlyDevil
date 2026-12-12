@@ -1,17 +1,6 @@
-import { Collapsible } from "@/components/collapsible";
-import { ExternalLink } from "@/components/external-link";
-import { JoinRoomForm } from "@/components/lobby/join-room-form";
-import { NavigationButton } from "@/components/navigation-button";
-import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
 import { Copy } from "@/components/ui/copy";
 import { Panel } from "@/components/ui/panel";
 import { Screen } from "@/components/ui/screen";
-import { Colors } from "@/styles/coloring";
-import { ContainerStyles } from "@/styles/containers";
-import { LinkButton } from "@/styles/linkButton";
-import { SymbolView } from "expo-symbols";
-import { Pressable, View } from "react-native";
 
 export default function HomeScreen() {
 	return (
@@ -26,6 +15,12 @@ export default function HomeScreen() {
 					secret.
 				</Copy>
 			</Panel>
+		</Screen>
+	);
+}
+
+/*
+
 			<NavigationButton href="/lobby?panel=create">
 				Create a room →
 			</NavigationButton>
@@ -82,6 +77,4 @@ export default function HomeScreen() {
 					</ThemedView>
 				</Pressable>
 			</ExternalLink>
-		</Screen>
-	);
-}
+			*/
