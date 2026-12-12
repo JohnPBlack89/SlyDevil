@@ -23,7 +23,6 @@ export default function HomeScreen() {
 					secret.
 				</Copy>
 			</Panel>
-			<NavigationButton href="/explore">Let's go exploring!</NavigationButton>
 			<NavigationButton href="/lobby?panel=create">
 				Create a room →
 			</NavigationButton>

@@ -1,10 +1,9 @@
-import { BottomTabInset, MaxContentWidth, Spacing } from "./spacing";
 import { StyleSheet } from "react-native";
+import { BottomTabInset, MaxContentWidth, Spacing } from "./spacing";
 
 export const ContainerStyles = StyleSheet.create({
-	scrollView: {
-		flex: 1,
-	},
+	brand: { fontSize: 13, fontWeight: "800", letterSpacing: 2.5 },
+	body: { paddingHorizontal: 24, paddingBottom: 24, gap: 20 },
 	contentContainer: {
 		flexDirection: "row",
 		justifyContent: "center",
@@ -16,12 +15,79 @@ export const ContainerStyles = StyleSheet.create({
 		justifyContent: "center",
 		flexDirection: "row",
 	},
-	titleContainer: {
-		gap: Spacing.three,
+	copy: { fontSize: 16, lineHeight: 24 },
+	field: { gap: 8 },
+	header: { padding: 24, gap: 12 },
+	heading: { fontSize: 19, lineHeight: 27, fontWeight: "700" },
+	heroSection: {
 		alignItems: "center",
+		justifyContent: "center",
+		flex: 1,
 		paddingHorizontal: Spacing.four,
-		paddingVertical: Spacing.six,
+		gap: Spacing.four,
 	},
+	innerContainer: {
+		paddingVertical: Spacing.two,
+		paddingHorizontal: Spacing.five,
+		borderRadius: Spacing.five,
+		flexDirection: "row",
+		alignItems: "center",
+		flexGrow: 1,
+		gap: Spacing.two,
+		maxWidth: MaxContentWidth,
+	},
+	input: {
+		flex: 1,
+		minWidth: 0,
+		paddingHorizontal: 12,
+		paddingVertical: 12,
+		fontSize: 16,
+		lineHeight: 24,
+	},
+	inputRow: {
+		borderWidth: 1,
+		borderRadius: 6,
+		flexDirection: "row",
+		alignItems: "center",
+		minHeight: 50,
+	},
+	label: { fontWeight: "600", fontSize: 14, lineHeight: 22 },
+	modal: {
+		width: "100%",
+		maxWidth: 420,
+		maxHeight: "80%",
+		borderWidth: 1,
+		borderRadius: 12,
+		padding: 24,
+		gap: 20,
+	},
+	modalBackdrop: {
+		flex: 1,
+		justifyContent: "center",
+		alignItems: "center",
+		padding: 24,
+		backgroundColor: "#00000088",
+	},
+	safeArea: {
+		flex: 1,
+		paddingHorizontal: Spacing.four,
+		alignItems: "center",
+		gap: Spacing.three,
+		paddingBottom: BottomTabInset + Spacing.three,
+		maxWidth: MaxContentWidth,
+	},
+	scroll: { flexGrow: 1, alignItems: "center" },
+	scrollView: {
+		flex: 1,
+	},
+	sheet: {
+		width: "100%",
+		maxWidth: 500,
+		borderWidth: 1,
+		borderRadius: 12,
+		overflow: "hidden",
+	},
+	small: { fontSize: 13, lineHeight: 20 },
 	stepContainer: {
 		gap: Spacing.three,
 		alignSelf: "stretch",
@@ -37,32 +103,13 @@ export const ContainerStyles = StyleSheet.create({
 		alignItems: "center",
 		flexDirection: "row",
 	},
-	innerContainer: {
-		paddingVertical: Spacing.two,
-		paddingHorizontal: Spacing.five,
-		borderRadius: Spacing.five,
-		flexDirection: "row",
-		alignItems: "center",
-		flexGrow: 1,
-		gap: Spacing.two,
-		maxWidth: MaxContentWidth,
-	},
-	safeArea: {
-		flex: 1,
-		paddingHorizontal: Spacing.four,
-		alignItems: "center",
-		gap: Spacing.three,
-		paddingBottom: BottomTabInset + Spacing.three,
-		maxWidth: MaxContentWidth,
-	},
-	heroSection: {
-		alignItems: "center",
-		justifyContent: "center",
-		flex: 1,
-		paddingHorizontal: Spacing.four,
-		gap: Spacing.four,
-	},
 	title: {
 		textAlign: "center",
+	},
+	titleContainer: {
+		gap: Spacing.three,
+		alignItems: "center",
+		paddingHorizontal: Spacing.four,
+		paddingVertical: Spacing.six,
 	},
 });
