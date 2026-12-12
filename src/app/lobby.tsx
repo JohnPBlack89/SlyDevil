@@ -5,15 +5,13 @@ import {
 	useRoomPreview,
 } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Copy,
-	DataRow,
-	Notice,
-	Panel,
-	Screen,
-	ui,
-} from "@/components/screen-ui";
+import { ActionButton } from "@/components/ui/action-button";
+import { Copy } from "@/components/ui/copy";
+import { DataRow } from "@/components/ui/data-row";
+import { Notice } from "@/components/ui/notice";
+import { Panel } from "@/components/ui/panel";
+import { Screen } from "@/components/ui/screen";
+import { ContainerStyles } from "@/styles/containers";
 import * as Linking from "expo-linking";
 import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
@@ -54,11 +52,11 @@ export default function GameLobbyScreen() {
 		>
 			panel === "create" ? <CreateGame /> : <GameFind />;
 			<Panel>
-				<Copy style={ui.label}>ROOM CODE</Copy>
-				<Copy selectable style={ui.code}>
+				<Copy style={ContainerStyles.label}>ROOM CODE</Copy>
+				<Copy selectable style={ContainerStyles.code}>
 					{room.code}
 				</Copy>
-				<View style={ui.row}>
+				<View style={ContainerStyles.row}>
 					<ActionButton variant="text" onPress={() => share(room.code)}>
 						{Platform.OS === "web" ? "Copy code" : "Share code"}
 					</ActionButton>
@@ -77,8 +75,8 @@ export default function GameLobbyScreen() {
 				</View>
 				{message ? <Notice>{message}</Notice> : null}
 			</Panel>
-			<View style={ui.row}>
-				<Copy heading style={ui.flex}>
+			<View style={ContainerStyles.row}>
+				<Copy heading style={ContainerStyles.container}>
 					Players 5 / {room.maxPlayers}
 				</Copy>
 				<Copy muted>Standard</Copy>
@@ -117,17 +115,17 @@ export default function GameLobbyScreen() {
 			) : (
 				<ActionButton disabled>Waiting for host</ActionButton>
 			)}
-			<View style={ui.row}>
+			<View style={ContainerStyles.row}>
 				{room.host && (
 					<NavigationButton
 						href={{ pathname: "/game", params: { edit: "true" } }}
 						variant="text"
-						style={ui.split}
+						style={ContainerStyles.split}
 					>
 						Room settings
 					</NavigationButton>
 				)}
-				<NavigationButton href="/" variant="text" style={ui.split}>
+				<NavigationButton href="/" variant="text" style={ContainerStyles.split}>
 					Leave room
 				</NavigationButton>
 			</View>

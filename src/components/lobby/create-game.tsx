@@ -1,17 +1,15 @@
 import { useRoomPreview } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Copy,
-	Field,
-	Notice,
-	Options,
-	Panel,
-	Screen,
-	SelectField,
-} from "@/components/screen-ui";
 import { router, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
+import { ActionButton } from "../ui/action-button";
+import { Copy } from "../ui/copy";
+import { Field } from "../ui/field";
+import { Notice } from "../ui/notice";
+import { Options } from "../ui/options";
+import { Panel } from "../ui/panel";
+import { Screen } from "../ui/screen";
+import { SelectField } from "../ui/select-field";
 
 export default function GameCreateScreen() {
 	const { room, setRoom } = useRoomPreview();

@@ -1,14 +1,12 @@
-﻿import { useRoomPreview } from "@/components/lobby/room-preview";
+﻿import { VoteChoices } from "@/components/game/vote";
+import { useRoomPreview } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Copy,
-	Notice,
-	Panel,
-	Screen,
-	VoteChoices,
-	ui,
-} from "@/components/screen-ui";
+import { ActionButton } from "@/components/ui/action-button";
+import { Copy } from "@/components/ui/copy";
+import { Notice } from "@/components/ui/notice";
+import { Panel } from "@/components/ui/panel";
+import { Screen } from "@/components/ui/screen";
+import { ContainerStyles } from "@/styles/containers";
 import { useFocusEffect } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 import { AppState, View } from "react-native";
@@ -32,8 +30,8 @@ export default function GameRoomScreen() {
 			subtitle={"Room " + room.code + " · Day 2 · Discussion / vote"}
 		>
 			<Panel>
-				<View style={ui.row}>
-					<Copy style={ui.flex}>Time remaining 01:24</Copy>
+				<View style={ContainerStyles.row}>
+					<Copy style={ContainerStyles.container}>Time remaining 01:24</Copy>
 					<Copy>5 players alive</Copy>
 				</View>
 				<Notice>Sample daytime state · The timer is illustrative.</Notice>
@@ -54,7 +52,7 @@ export default function GameRoomScreen() {
 							: "Find the Devils through discussion and voting. Keep your identity secret."}
 					</Copy>
 				)}
-				<Copy muted style={ui.small}>
+				<Copy muted style={ContainerStyles.small}>
 					Only you can see your role and night results.
 				</Copy>
 			</Panel>
@@ -84,8 +82,8 @@ export default function GameRoomScreen() {
 				<Copy>Alex: Who did everyone suspect?</Copy>
 				<Copy muted>System: Day 2 has started.</Copy>
 			</Panel>
-			<View style={ui.row}>
-				<Copy muted style={ui.flex}>
+			<View style={ContainerStyles.row}>
+				<Copy muted style={ContainerStyles.container}>
 					Preview session
 				</Copy>
 				<ActionButton variant="text" onPress={() => setLeaving(true)}>

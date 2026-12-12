@@ -4,6 +4,7 @@ import { BottomTabInset, MaxContentWidth, Spacing } from "./spacing";
 export const ContainerStyles = StyleSheet.create({
 	brand: { fontSize: 13, fontWeight: "800", letterSpacing: 2.5 },
 	body: { paddingHorizontal: 24, paddingBottom: 24, gap: 20 },
+	code: { fontSize: 28, lineHeight: 36, letterSpacing: 4, fontWeight: "700" },
 	contentContainer: {
 		flexDirection: "row",
 		justifyContent: "center",
@@ -68,6 +69,12 @@ export const ContainerStyles = StyleSheet.create({
 		padding: 24,
 		backgroundColor: "#00000088",
 	},
+	row: {
+		flexDirection: "row",
+		flexWrap: "wrap",
+		alignItems: "center",
+		gap: 12,
+	},
 	safeArea: {
 		flex: 1,
 		paddingHorizontal: Spacing.four,
@@ -88,6 +95,7 @@ export const ContainerStyles = StyleSheet.create({
 		overflow: "hidden",
 	},
 	small: { fontSize: 13, lineHeight: 20 },
+	split: { flexGrow: 1, flexBasis: 140 },
 	stepContainer: {
 		gap: Spacing.three,
 		alignSelf: "stretch",

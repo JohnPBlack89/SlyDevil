@@ -1,19 +1,18 @@
-import {
-	Tabs,
-	TabList,
-	TabTrigger,
-	TabSlot,
-	TabTriggerSlotProps,
-	TabListProps,
-} from "expo-router/ui";
-import { SymbolView } from "expo-symbols";
-import { Pressable, useColorScheme, View, StyleSheet } from "react-native";
+import { useTheme } from "@/hooks/use-theme";
+import { Colors } from "@/styles/coloring";
 import { ContainerStyles } from "@/styles/containers";
+import { Spacing } from "@/styles/spacing";
+import {
+	TabList,
+	TabListProps,
+	Tabs,
+	TabSlot,
+	TabTrigger,
+	TabTriggerSlotProps,
+} from "expo-router/ui";
+import { Pressable, StyleSheet, useColorScheme, View } from "react-native";
 import { ThemedText } from "./themed-text";
 import { ThemedView } from "./themed-view";
-import { Colors } from "@/styles/coloring";
-import { MaxContentWidth, Spacing } from "@/styles/spacing";
-import { useTheme } from "@/hooks/use-theme";
 
 export default function AppTabs() {
 	const theme = useTheme();
@@ -28,7 +27,7 @@ export default function AppTabs() {
 					<TabTrigger name="explore" href="/explore" asChild>
 						<TabButton>Explore</TabButton>
 					</TabTrigger>
-					<TabTrigger name="Login" href="/account-login" asChild>
+					<TabTrigger name="Login" href="/account?panel=login" asChild>
 						<TabButton>Login</TabButton>
 					</TabTrigger>
 				</CustomTabList>

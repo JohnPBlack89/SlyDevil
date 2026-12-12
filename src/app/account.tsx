@@ -1,12 +1,10 @@
 import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Copy,
-	Field,
-	Notice,
-	Panel,
-	Screen,
-} from "@/components/screen-ui";
+import { ActionButton } from "@/components/ui/action-button";
+import { Copy } from "@/components/ui/copy";
+import { Field } from "@/components/ui/field";
+import { Notice } from "@/components/ui/notice";
+import { Panel } from "@/components/ui/panel";
+import { Screen } from "@/components/ui/screen";
 import { useState } from "react";
 
 export default function AccountViewScreen() {

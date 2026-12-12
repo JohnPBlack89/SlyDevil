@@ -1,7 +1,10 @@
 import { defaultRoom, useRoomPreview } from "@/components/lobby/room-preview";
-import { ActionButton, Copy, Field, Notice } from "@/components/screen-ui";
 import { router, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
+import { ActionButton } from "../ui/action-button";
+import { Copy } from "../ui/copy";
+import { Field } from "../ui/field";
+import { Notice } from "../ui/notice";
 
 export function JoinRoomForm() {
 	const { setRoom } = useRoomPreview();
@@ -21,7 +24,7 @@ export function JoinRoomForm() {
 			return;
 		}
 		setRoom({ ...defaultRoom, host: false });
-		router.navigate("/game-lobby");
+		router.navigate("/lobby");
 	}
 	return (
 		<>

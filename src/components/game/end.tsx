@@ -3,8 +3,12 @@ import {
 	useRoomPreview,
 } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import { Copy, DataRow, Notice, Panel, Screen } from "@/components/screen-ui";
 import { View } from "react-native";
+import { Copy } from "../ui/copy";
+import { DataRow } from "../ui/data-row";
+import { Notice } from "../ui/notice";
+import { Panel } from "../ui/panel";
+import { Screen } from "../ui/screen";
 
 export default function GameEndScreen() {
 	const { room } = useRoomPreview();

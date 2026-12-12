@@ -1,12 +1,10 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Check,
-	Field,
-	Notice,
-	Screen,
-} from "@/components/screen-ui";
 import { useState } from "react";
+import { ActionButton } from "../ui/action-button";
+import { Check } from "../ui/check";
+import { Field } from "../ui/field";
+import { Notice } from "../ui/notice";
+import { Screen } from "../ui/screen";
 
 export default function SignUpScreen() {
 	const [name, setName] = useState("");

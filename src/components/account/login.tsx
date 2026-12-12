@@ -1,14 +1,12 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
-import {
-	ActionButton,
-	Check,
-	Field,
-	Notice,
-	Screen,
-	ui,
-} from "@/components/screen-ui";
+import { ContainerStyles } from "@/styles/containers";
 import { useState } from "react";
 import { View } from "react-native";
+import { ActionButton } from "../ui/action-button";
+import { Check } from "../ui/check";
+import { Field } from "../ui/field";
+import { Notice } from "../ui/notice";
+import { Screen } from "../ui/screen";
 
 export default function LoginScreen() {
 	const [email, setEmail] = useState("");
@@ -54,8 +52,8 @@ export default function LoginScreen() {
 				autoComplete="current-password"
 				onSubmitEditing={submit}
 			/>
-			<View style={ui.row}>
-				<View style={ui.split}>
+			<View style={ContainerStyles.row}>
+				<View style={ContainerStyles.split}>
 					<Check
 						label="Remember me"
 						checked={remember}
