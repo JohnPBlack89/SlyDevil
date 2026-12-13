@@ -6,7 +6,6 @@ import { ActionButton } from "../ui/action-button";
 import { Check } from "../ui/check";
 import { Field } from "../ui/field";
 import { Notice } from "../ui/notice";
-import { Screen } from "../ui/screen";
 
 export default function LoginScreen() {
 	const [email, setEmail] = useState("");
@@ -25,7 +24,7 @@ export default function LoginScreen() {
 		);
 	}
 	return (
-		<Screen title="Login" subtitle="Welcome back. Your next game is waiting.">
+		<>
 			<Field
 				label="Email address"
 				placeholder="you@example.com"
@@ -86,6 +85,6 @@ export default function LoginScreen() {
 			<NavigationButton href="/account?panel=view" variant="text">
 				Preview account screen
 			</NavigationButton>
-		</Screen>
+		</>
 	);
 }

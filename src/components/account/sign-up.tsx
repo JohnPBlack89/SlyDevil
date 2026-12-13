@@ -4,7 +4,6 @@ import { ActionButton } from "../ui/action-button";
 import { Check } from "../ui/check";
 import { Field } from "../ui/field";
 import { Notice } from "../ui/notice";
-import { Screen } from "../ui/screen";
 
 export default function SignUpScreen() {
 	const [name, setName] = useState("");
@@ -31,10 +30,7 @@ export default function SignUpScreen() {
 		);
 	}
 	return (
-		<Screen
-			title="Create Account"
-			subtitle="Choose the name other players will see."
-		>
+		<>
 			<Field
 				label="Display name"
 				placeholder="Johnny"
@@ -101,6 +97,6 @@ export default function SignUpScreen() {
 			<Notice>
 				Account preview. Registration and legal documents are not available yet.
 			</Notice>
-		</Screen>
+		</>
 	);
 }
