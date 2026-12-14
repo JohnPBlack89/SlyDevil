@@ -23,7 +23,6 @@ export default function RootLayout() {
 				<AnimatedSplashOverlay />
 				<RoomPreviewProvider>
 					<Stack
-						initialRouteName="index"
 						screenOptions={{
 							headerShown: false,
 							contentStyle: { backgroundColor: theme.background },
