@@ -1,11 +1,12 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
 import { useState } from "react";
+import { ThemedText } from "../themed-text";
 import { ActionButton } from "../ui/action-button";
 import { Check } from "../ui/check";
 import { Field } from "../ui/field";
-import { Notice } from "../ui/notice";
+import { submitAccount } from "./submitFunction";
 
-export default function SignUpScreen() {
+export default function SignUp() {
 	const [name, setName] = useState("");
 	const [email, setEmail] = useState("");
 	const [password, setPassword] = useState("");
@@ -13,24 +14,16 @@ export default function SignUpScreen() {
 	const [terms, setTerms] = useState(false);
 	const [message, setMessage] = useState("");
 	const [error, setError] = useState(false);
-	function submit() {
-		let invalid = "";
-		if (!name.trim()) invalid = "Enter a display name.";
-		else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()))
-			invalid = "Enter a valid email address.";
-		else if (password.length < 8)
-			invalid = "Use at least 8 characters for your password.";
-		else if (password !== confirm) invalid = "Your passwords do not match.";
-		else if (!terms)
-			invalid = "Agree to the Terms and Privacy Policy to continue.";
-		setError(!!invalid);
-		setMessage(
-			invalid ||
-				"Account creation is not connected yet. Your details have not been sent or saved.",
-		);
-	}
+
 	return (
 		<>
+			<ThemedText>Account Sign Up</ThemedText>
+			<NavigationButton href="/account?panel=login" variant="text">
+				Already have an account? Log in
+			</NavigationButton>
+			<NavigationButton href="/" variant="secondary">
+				Back to home
+			</NavigationButton>
 			<Field
 				label="Display name"
 				placeholder="Johnny"
@@ -79,24 +72,25 @@ export default function SignUpScreen() {
 				secureTextEntry
 				autoCapitalize="none"
 				autoComplete="new-password"
-				onSubmitEditing={submit}
+				onSubmitEditing={submitAccount}
 			/>
+
+			<ActionButton onPress={submitAccount}>Create account →</ActionButton>
+
 			<Check
 				label="I agree to the Terms and Privacy Policy"
 				checked={terms}
 				onChange={setTerms}
 			/>
-			{message ? <Notice error={error}>{message}</Notice> : null}
-			<ActionButton onPress={submit}>Create account →</ActionButton>
-			<NavigationButton href="/account?panel=login" variant="text">
-				Already have an account? Log in
-			</NavigationButton>
-			<NavigationButton href="/" variant="secondary">
-				Back to home
-			</NavigationButton>
-			<Notice>
-				Account preview. Registration and legal documents are not available yet.
-			</Notice>
 		</>
 	);
 }
+
+/*
+
+
+			<Notice>
+				Account preview. Registration and legal documents are not available yet.
+			</Notice>
+			
+		*/

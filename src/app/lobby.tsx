@@ -8,7 +8,6 @@ import { NavigationButton } from "@/components/navigation-button";
 import { ActionButton } from "@/components/ui/action-button";
 import { Copy } from "@/components/ui/copy";
 import { DataRow } from "@/components/ui/data-row";
-import { Notice } from "@/components/ui/notice";
 import { Panel } from "@/components/ui/panel";
 import { Screen } from "@/components/ui/screen";
 import { ContainerStyles } from "@/styles/containers";
@@ -73,7 +72,6 @@ export default function GameLobbyScreen() {
 						{Platform.OS === "web" ? "Copy invite link" : "Share invite link"}
 					</ActionButton>
 				</View>
-				{message ? <Notice>{message}</Notice> : null}
 			</Panel>
 			<View style={ContainerStyles.row}>
 				<Copy heading style={ContainerStyles.container}>
@@ -100,7 +98,6 @@ export default function GameLobbyScreen() {
 					/>
 				))}
 			</View>
-			<Notice>Waiting for Riley to get ready…</Notice>
 			<ActionButton
 				variant="secondary"
 				accessibilityState={{ selected: ready }}
@@ -131,10 +128,6 @@ export default function GameLobbyScreen() {
 			</View>
 			<Panel>
 				<Copy heading>Sample lobby</Copy>
-				<Notice>
-					These players illustrate the waiting state. Live readiness and
-					multiplayer are not connected yet.
-				</Notice>
 				<NavigationButton href="/game" variant="secondary">
 					Preview game screen
 				</NavigationButton>

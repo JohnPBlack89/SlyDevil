@@ -1,5 +1,6 @@
 import { ActionButton } from "@/components/ui/action-button";
 import { useState } from "react";
+import { ThemedText } from "../themed-text";
 import { Copy } from "../ui/copy";
 import { Notice } from "../ui/notice";
 import { Panel } from "../ui/panel";
@@ -10,6 +11,7 @@ export default function EditAccount() {
 	const [savedName, setSavedName] = useState("Johnny");
 	return (
 		<>
+			<ThemedText>Edit Your Account</ThemedText>
 			<Panel>
 				<Copy heading>Edit Sample Name</Copy>
 				<Copy muted>Edit Sample player · Account preview</Copy>

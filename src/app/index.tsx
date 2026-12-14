@@ -1,4 +1,5 @@
 import { NavigationButton } from "@/components/navigation-button";
+import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Copy } from "@/components/ui/copy";
 import { Panel } from "@/components/ui/panel";
@@ -8,6 +9,7 @@ import { ContainerStyles } from "@/styles/containers";
 export default function HomeScreen() {
 	return (
 		<Screen title="Home Page" subtitle="Trust is a dangerous game">
+			<ThemedText>Lobby</ThemedText>
 			<ThemedView style={ContainerStyles.row}>
 				<NavigationButton
 					href="/lobby?panel=create"
@@ -24,6 +26,7 @@ export default function HomeScreen() {
 					Find Room
 				</NavigationButton>
 			</ThemedView>
+			<ThemedText>Account</ThemedText>
 			<ThemedView style={ContainerStyles.row}>
 				<NavigationButton
 					href="/account?panel=login"
@@ -38,6 +41,16 @@ export default function HomeScreen() {
 					style={ContainerStyles.split}
 				>
 					Sign Up
+				</NavigationButton>
+			</ThemedView>
+			<ThemedText>Game</ThemedText>
+			<ThemedView style={ContainerStyles.row}>
+				<NavigationButton
+					href="/game"
+					variant="secondary"
+					style={ContainerStyles.split}
+				>
+					Game
 				</NavigationButton>
 			</ThemedView>
 

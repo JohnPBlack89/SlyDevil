@@ -1,30 +1,32 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
 import { ContainerStyles } from "@/styles/containers";
 import { useState } from "react";
-import { View } from "react-native";
+import { ThemedText } from "../themed-text";
+import { ThemedView } from "../themed-view";
 import { ActionButton } from "../ui/action-button";
 import { Check } from "../ui/check";
 import { Field } from "../ui/field";
 import { Notice } from "../ui/notice";
+import { submitAccount } from "./submitFunction";
 
-export default function LoginScreen() {
+export default function AccountLogin() {
 	const [email, setEmail] = useState("");
 	const [password, setPassword] = useState("");
 	const [remember, setRemember] = useState(false);
 	const [message, setMessage] = useState("");
 	const [error, setError] = useState(false);
-	function submit() {
-		const invalid =
-			!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) || !password;
-		setError(invalid);
-		setMessage(
-			invalid
-				? "Enter a valid email address and your password."
-				: "Sign-in is not connected yet. Your details have not been sent or saved.",
-		);
-	}
 	return (
 		<>
+			<ThemedText>Login Component</ThemedText>
+			<NavigationButton href="/account?panel=view" variant="text">
+				Preview account screen
+			</NavigationButton>
+			<NavigationButton href="/account?panel=create" variant="text">
+				New here? Create an account
+			</NavigationButton>
+			<NavigationButton href="/" variant="secondary">
+				Back to home
+			</NavigationButton>
 			<Field
 				label="Email address"
 				placeholder="you@example.com"
@@ -49,16 +51,16 @@ export default function LoginScreen() {
 				secureTextEntry
 				autoCapitalize="none"
 				autoComplete="current-password"
-				onSubmitEditing={submit}
+				onSubmitEditing={submitAccount}
 			/>
-			<View style={ContainerStyles.row}>
-				<View style={ContainerStyles.split}>
+			<ThemedView style={ContainerStyles.row}>
+				<ThemedView style={ContainerStyles.split}>
 					<Check
 						label="Remember me"
 						checked={remember}
 						onChange={setRemember}
 					/>
-				</View>
+				</ThemedView>
 				<ActionButton
 					variant="text"
 					onPress={() => {
@@ -70,21 +72,9 @@ export default function LoginScreen() {
 				>
 					Forgot password?
 				</ActionButton>
-			</View>
+			</ThemedView>
 			{message ? <Notice error={error}>{message}</Notice> : null}
-			<ActionButton onPress={submit}>Log in →</ActionButton>
-			<NavigationButton href="/account?panel=create" variant="text">
-				New here? Create an account
-			</NavigationButton>
-			<NavigationButton href="/" variant="secondary">
-				Back to home
-			</NavigationButton>
-			<Notice>
-				Account preview. Sign-in and Remember me are not connected yet.
-			</Notice>
-			<NavigationButton href="/account?panel=view" variant="text">
-				Preview account screen
-			</NavigationButton>
+			<ActionButton onPress={submitAccount}>Log in →</ActionButton>
 		</>
 	);
 }
