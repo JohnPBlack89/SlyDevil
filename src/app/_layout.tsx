@@ -21,15 +21,17 @@ export default function RootLayout() {
 		<SafeAreaProvider style={{ flex: 1, backgroundColor: theme.background }}>
 			<ThemeProvider value={navigationTheme}>
 				<AnimatedSplashOverlay />
-				<RoomPreviewProvider>
-					<Stack
-						screenOptions={{
-							headerShown: false,
-							contentStyle: { backgroundColor: theme.background },
-						}}
-					/>
-				</RoomPreviewProvider>
+				<Stack
+					screenOptions={{
+						headerShown: false,
+						contentStyle: { backgroundColor: theme.background },
+					}}
+				/>
 			</ThemeProvider>
 		</SafeAreaProvider>
 	);
 }
+
+/*
+	<RoomPreviewProvider>
+*/

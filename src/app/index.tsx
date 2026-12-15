@@ -5,6 +5,7 @@ import { Copy } from "@/components/ui/copy";
 import { Panel } from "@/components/ui/panel";
 import { Screen } from "@/components/ui/screen";
 import { ContainerStyles } from "@/styles/containers";
+import Board from "./tictactoe";
 
 export default function HomeScreen() {
 	return (
@@ -53,7 +54,7 @@ export default function HomeScreen() {
 					Game
 				</NavigationButton>
 			</ThemedView>
-
+			<Board />
 			<Panel>
 				<Copy heading>How to play</Copy>
 				<Copy>

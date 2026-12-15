@@ -17,5 +17,4 @@ export function Panel({ style, ...props }: ViewProps) {
 
 export const ui = StyleSheet.create({
 	panel: { borderWidth: 1, borderRadius: 8, padding: 18, gap: 12 },
-	heading: { fontSize: 19, lineHeight: 27, fontWeight: "700" },
 });

@@ -1,4 +1,5 @@
 import { useTheme } from "@/hooks/use-theme";
+import { ContainerStyles } from "@/styles/containers";
 import { Text } from "react-native";
 
 export function Notice({
@@ -13,7 +14,11 @@ export function Notice({
 		<Text
 			accessibilityRole={error ? "alert" : undefined}
 			accessibilityLiveRegion="polite"
-			style={[ui.copy, ui.small, { color: error ? theme.error : theme.muted }]}
+			style={[
+				ContainerStyles.copy,
+				ContainerStyles.small,
+				{ color: error ? theme.error : theme.muted },
+			]}
 		>
 			{children}
 		</Text>
