@@ -1,6 +1,6 @@
 import { ContainerStyles } from "@/styles/containers";
 import { View } from "react-native";
-import { NavigationButton } from "../navigation-button";
+import { NavigationButton } from "./navigation-button";
 
 export default function Navbar() {
 	return (

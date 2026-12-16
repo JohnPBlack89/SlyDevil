@@ -1,8 +1,8 @@
 import { useState } from "react";
+import { Copy } from "../copy";
+import { Field } from "../field";
+import { Panel } from "../panel";
 import { ThemedText } from "../themed-text";
-import { Copy } from "../ui/copy";
-import { Field } from "../ui/field";
-import { Panel } from "../ui/panel";
 
 export default function ViewAccount() {
 	const [name, setName] = useState("Johnny");

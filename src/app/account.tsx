@@ -2,7 +2,7 @@ import EditAccount from "@/components/account/edit";
 import AccountLogin from "@/components/account/login";
 import SignUp from "@/components/account/sign-up";
 import ViewAccount from "@/components/account/view";
-import { Screen } from "@/components/ui/screen";
+import { Screen } from "@/components/screen";
 import { useLocalSearchParams } from "expo-router";
 
 export default function AccountViewScreen() {

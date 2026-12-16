@@ -1,10 +1,10 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
 import { useState } from "react";
+import { ActionButton } from "../action-button";
+import { Check } from "../check";
+import { Field } from "../field";
 import { ThemedText } from "../themed-text";
-import { ActionButton } from "../ui/action-button";
-import { Check } from "../ui/check";
-import { Field } from "../ui/field";
-import { submitAccount } from "./submitFunction";
+import { submitAccount } from "./submit-function";
 
 export default function SignUp() {
 	const [name, setName] = useState("");

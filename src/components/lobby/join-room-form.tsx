@@ -1,10 +1,10 @@
 import { defaultRoom, useRoomPreview } from "@/components/lobby/room-preview";
 import { router, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
-import { ActionButton } from "../ui/action-button";
-import { Copy } from "../ui/copy";
-import { Field } from "../ui/field";
-import { Notice } from "../ui/notice";
+import { ActionButton } from "../action-button";
+import { Copy } from "../copy";
+import { Field } from "../field";
+import { Notice } from "../notice";
 
 export function JoinRoomForm() {
 	const { setRoom } = useRoomPreview();

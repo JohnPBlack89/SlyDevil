@@ -1,13 +1,13 @@
 ﻿import { NavigationButton } from "@/components/navigation-button";
 import { ContainerStyles } from "@/styles/containers";
 import { useState } from "react";
+import { ActionButton } from "../action-button";
+import { Check } from "../check";
+import { Field } from "../field";
+import { Notice } from "../notice";
 import { ThemedText } from "../themed-text";
 import { ThemedView } from "../themed-view";
-import { ActionButton } from "../ui/action-button";
-import { Check } from "../ui/check";
-import { Field } from "../ui/field";
-import { Notice } from "../ui/notice";
-import { submitAccount } from "./submitFunction";
+import { submitAccount } from "./submit-function";
 
 export default function AccountLogin() {
 	const [email, setEmail] = useState("");

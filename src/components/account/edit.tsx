@@ -1,9 +1,9 @@
-import { ActionButton } from "@/components/ui/action-button";
+import { ActionButton } from "@/components/action-button";
 import { useState } from "react";
+import { Copy } from "../copy";
+import { Notice } from "../notice";
+import { Panel } from "../panel";
 import { ThemedText } from "../themed-text";
-import { Copy } from "../ui/copy";
-import { Notice } from "../ui/notice";
-import { Panel } from "../ui/panel";
 
 export default function EditAccount() {
 	const [name, setName] = useState("Johnny");

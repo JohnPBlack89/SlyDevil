@@ -1,6 +1,6 @@
 import { JoinRoomForm } from "@/components/lobby/join-room-form";
 import { NavigationButton } from "@/components/navigation-button";
-import { Screen } from "../ui/screen";
+import { Screen } from "../screen";
 
 export default function GameFindScreen() {
 	return (

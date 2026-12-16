@@ -1,9 +1,9 @@
+import { Copy } from "@/components/copy";
 import { NavigationButton } from "@/components/navigation-button";
+import { Panel } from "@/components/panel";
+import { Screen } from "@/components/screen";
 import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
-import { Copy } from "@/components/ui/copy";
-import { Panel } from "@/components/ui/panel";
-import { Screen } from "@/components/ui/screen";
 import { ContainerStyles } from "@/styles/containers";
 
 export default function HomeScreen() {

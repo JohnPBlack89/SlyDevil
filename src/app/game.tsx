@@ -1,11 +1,11 @@
-﻿import { VoteChoices } from "@/components/game/vote";
+﻿import { ActionButton } from "@/components/action-button";
+import { Copy } from "@/components/copy";
+import { VoteChoices } from "@/components/game/vote";
 import { useRoomPreview } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import { ActionButton } from "@/components/ui/action-button";
-import { Copy } from "@/components/ui/copy";
-import { Notice } from "@/components/ui/notice";
-import { Panel } from "@/components/ui/panel";
-import { Screen } from "@/components/ui/screen";
+import { Notice } from "@/components/notice";
+import { Panel } from "@/components/panel";
+import { Screen } from "@/components/screen";
 import { ContainerStyles } from "@/styles/containers";
 import { useFocusEffect } from "expo-router";
 import { useCallback, useEffect, useState } from "react";

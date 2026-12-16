@@ -3,6 +3,7 @@
 	"compilerOptions": {
 		"strict": true,
 		"types": ["node"],
+		"ignoreDeprecations": "6.0",
 		"paths": {
 			"@/*": ["./src/*"],
 			"@/assets/*": ["./assets/*"],
