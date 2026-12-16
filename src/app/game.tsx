@@ -1,9 +1,6 @@
 ﻿import { ActionButton } from "@/components/action-button";
 import { Copy } from "@/components/copy";
-import { VoteChoices } from "@/components/game/vote";
-import { useRoomPreview } from "@/components/lobby/room-preview";
 import { NavigationButton } from "@/components/navigation-button";
-import { Notice } from "@/components/notice";
 import { Panel } from "@/components/panel";
 import { Screen } from "@/components/screen";
 import { ContainerStyles } from "@/styles/containers";
@@ -12,7 +9,6 @@ import { useCallback, useEffect, useState } from "react";
 import { AppState, View } from "react-native";
 
 export default function GameRoomScreen() {
-	const { room } = useRoomPreview();
 	const [revealed, setRevealed] = useState(false);
 	const [target, setTarget] = useState("");
 	const [vote, setVote] = useState("");
@@ -25,58 +21,7 @@ export default function GameRoomScreen() {
 		return () => subscription.remove();
 	}, []);
 	return (
-		<Screen
-			title="Game Room"
-			subtitle={"Room " + room.code + " · Day 2 · Discussion / vote"}
-		>
-			<Panel>
-				<View style={ContainerStyles.row}>
-					<Copy style={ContainerStyles.container}>Time remaining 01:24</Copy>
-					<Copy>5 players alive</Copy>
-				</View>
-				<Notice>Sample daytime state · The timer is illustrative.</Notice>
-			</Panel>
-			<Panel>
-				<Copy heading>
-					{revealed
-						? "Your role: " + (room.host ? "Oracle" : "Villager")
-						: "Your role: [Hidden]"}
-				</Copy>
-				<ActionButton variant="text" onPress={() => setRevealed(!revealed)}>
-					{revealed ? "Hide role" : "Reveal privately"}
-				</ActionButton>
-				{revealed && (
-					<Copy>
-						{room.host
-							? "Each night, learn whether a player is a Devil. Keep your identity secret."
-							: "Find the Devils through discussion and voting. Keep your identity secret."}
-					</Copy>
-				)}
-				<Copy muted style={ContainerStyles.small}>
-					Only you can see your role and night results.
-				</Copy>
-			</Panel>
-			<VoteChoices
-				options={
-					room.host
-						? ["Alex", "Sam", "Riley", "Morgan"]
-						: ["Johnny", "Alex", "Sam", "Riley"]
-				}
-				value={target}
-				onChange={setTarget}
-				disabled={!!vote}
-			/>
-			<ActionButton
-				disabled={!target || !!vote}
-				onPress={() => setVote(target)}
-			>
-				{vote ? "Vote confirmed" : "Confirm vote →"}
-			</ActionButton>
-			<Notice>
-				{vote
-					? "3 / 5 votes submitted · Your sample ballot is confirmed."
-					: "2 / 5 votes submitted · Ballots stay private"}
-			</Notice>
+		<Screen title="Game Room" subtitle={"Game Room"}>
 			<Panel>
 				<Copy heading>Room discussion / activity</Copy>
 				<Copy>Alex: Who did everyone suspect?</Copy>
@@ -90,22 +35,6 @@ export default function GameRoomScreen() {
 					Leave game
 				</ActionButton>
 			</View>
-			{leaving && (
-				<Panel>
-					<Copy heading>Leave this game?</Copy>
-					<Copy>You can return to the sample lobby.</Copy>
-					<NavigationButton href="/" variant="secondary" replace>
-						Leave game
-					</NavigationButton>
-					<ActionButton variant="text" onPress={() => setLeaving(false)}>
-						Keep playing
-					</ActionButton>
-				</Panel>
-			)}
-			<Notice>
-				Night phase swaps voting for your private action. Live chat and game
-				actions are not connected yet.
-			</Notice>
 			<NavigationButton href="/game?panel=end" variant="secondary">
 				Preview game over
 			</NavigationButton>

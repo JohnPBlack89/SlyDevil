@@ -4,7 +4,6 @@ import * as SplashScreen from "expo-splash-screen";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { AnimatedSplashOverlay } from "@/components/animated-icon";
-import { RoomPreviewProvider } from "@/components/lobby/room-preview";
 import { useTheme } from "@/hooks/use-theme";
 import { NavigationThemes } from "@/styles/coloring";
 
@@ -31,7 +30,3 @@ export default function RootLayout() {
 		</SafeAreaProvider>
 	);
 }
-
-/*
-	<RoomPreviewProvider>
-*/
