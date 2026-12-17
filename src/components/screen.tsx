@@ -3,7 +3,7 @@ import { ContainerStyles } from "@/styles/containers";
 import { type ReactNode } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Copy } from "./copy";
+import Navbar from "./navbar";
 
 export function Screen({
 	title,
@@ -40,11 +40,7 @@ export function Screen({
 					]}
 				>
 					<View style={ContainerStyles.header}>
-						<Copy style={ContainerStyles.brand}>SLY DEVIL</Copy>
-						<Copy heading style={ContainerStyles.title}>
-							{title}
-						</Copy>
-						<Copy muted>{subtitle}</Copy>
+						<Navbar title={title} subtitle={subtitle} />
 					</View>
 					<View style={ContainerStyles.body}>{children}</View>
 				</View>

@@ -1,8 +1,29 @@
+import { View } from "react-native";
 import { ActionButton } from "../action-button";
+import { DataRow } from "../data-row";
 
 export function readyUp() {
 	return (
-		<>
+        <>
+            <View>
+                            {previewPlayers.map((player, index) => (
+                                <DataRow
+                                    key={player.name}
+                                    name={
+                                        index === 0
+                                            ? player.name + (room.host ? " (you / host)" : " (host)")
+                                            : index === 4 && !room.host
+                                                ? player.name + " (you)"
+                                                : player.name
+                                    }
+                                    detail={
+                                        (index === (room.host ? 0 : 4) ? ready : player.ready)
+                                            ? "Ready"
+                                            : "Not ready"
+                                    }
+                                />
+                            ))}
+                        </View>
 			<ActionButton
 				variant="secondary"
 				accessibilityState={{ selected: ready }}

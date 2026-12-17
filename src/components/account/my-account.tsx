@@ -4,7 +4,7 @@ import { Field } from "../field";
 import { Panel } from "../panel";
 import { ThemedText } from "../themed-text";
 
-export default function ViewAccount() {
+export default function MyAccount() {
 	const [name, setName] = useState("Johnny");
 	const [message, setMessage] = useState("");
 	return (

@@ -1,5 +1,34 @@
 Run lint and typecheck before declaring any task done.
 
+## 1. Build the account system
+
+- [ ] Set up the account database.
+- [ ] Allow users to register an account.
+- [ ] Allow users to log in and out.
+- [ ] Keep users signed in across app restarts.
+- [ ] Let users view their account details.
+- [ ] Let users edit their account details.
+- [ ] Add password recovery.
+
+## 2. Build the lobby system
+
+- [ ] Let players create a room.
+- [ ] Generate a unique room code.
+- [ ] Let players join a room by code.
+- [ ] Let players leave a room.
+- [ ] Let the host manage room settings.
+- [ ] Let players mark themselves as ready.
+- [ ] Let the host start the game.
+
+## 3. Build the game system
+
+- [ ] Assign roles to players.
+- [ ] Resolve player abilities.
+- [ ] Collect and count votes.
+- [ ] Manage transitions between game phases.
+- [ ] Determine the winners.
+- [ ] Add private role, night action, voting, and results screens.
+
 ## First multiplayer milestone
 
 - [ ] Two players on separate devices can join the same room and see the lobby update.
@@ -7,13 +36,7 @@ Run lint and typecheck before declaring any task done.
 Get this working before implementing the full multiplayer game. It depends on
 the frontend lobby, backend room/session handling, and synchronized updates.
 
-// 1. Organize the project
-
-## 2. Build the Expo frontend
-
-- [ ] Add private role, night action, voting, and results screens.
-
-## 3. Create the multiplayer backend
+## 6. Create the multiplayer backend
 
 - [ ] Move authoritative game state and rule execution onto the Node server.
 - [ ] Add room creation and joining with room codes.
@@ -23,7 +46,7 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Synchronize lobby changes and game turns across devices.
 - [ ] Support disconnects and reconnects.
 
-## 4. Connect MongoDB Atlas
+## 7. Connect MongoDB Atlas
 
 - [ ] Create a database user for the app.
 - [ ] Add the MongoDB driver to the backend.
@@ -32,7 +55,7 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Save and load rooms and game state.
 - [ ] Verify that games can resume after a server restart.
 
-## 5. Deploy to Render
+## 8. Deploy to Render
 
 - [ ] Update the Dockerfile to install dependencies and build the necessary files.
 - [ ] Test the container locally.
@@ -42,7 +65,7 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Configure the frontend to call the deployed API.
 - [ ] Choose Render or Expo EAS Hosting for the web frontend and deploy it.
 
-## 6. Test online
+## 9. Test online
 
 - [ ] Play a complete game using multiple devices.
 - [ ] Verify that roles and ballots stay private.
@@ -50,7 +73,7 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Test refreshing, disconnecting, and rejoining.
 - [ ] Check server logs and database persistence.
 
-## 7. Build and release mobile apps
+## 10. Build and release mobile apps
 
 - [ ] Configure Expo EAS Build.
 - [ ] Create Android and iOS testing builds.
@@ -104,3 +127,10 @@ Reference: [W3C WCAG 2.2 quick reference](https://www.w3.org/WAI/WCAG22/quickref
 - Current prototype: shared-device browser game; game state lives in browser memory.
 - Existing resources: [README](README.md), [Docker deployment guide](DOCKER.md),
   and [accessibility notes](ACCESSIBILITY.md).
+
+## 11. Add player progression
+
+- [ ] Show match history.
+- [ ] Track player statistics.
+- [ ] Add achievements.
+- [ ] Let players add friends.
