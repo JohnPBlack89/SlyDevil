@@ -2,13 +2,26 @@ Run lint and typecheck before declaring any task done.
 
 ## 1. Build the account system
 
-- [ ] Set up the account database.
-- [ ] Allow users to register an account.
-- [ ] Allow users to log in and out.
+### Configure Supabase and Google
+
+- [x] Create the Supabase project.
+- [x] Create a Google Cloud OAuth client.
+- [ ] Apply the [engine migration](supabase/migrations/20261230000000_engine.sql) in Supabase and verify the tables and row-level security policies.
+- [ ] Confirm Google Auth Platform branding, support email and external audience. Add test users while in testing mode.
+- [ ] Confirm the OAuth client is a Web application and add the Expo web origin (usually `http://localhost:8081`) to Authorized JavaScript origins.
+- [ ] Copy the callback URL from Supabase Authentication → Providers → Google into Google's Authorized redirect URIs.
+- [ ] Enable Google in Supabase, enter the client ID and secret, and save. Keep the secret out of Expo and Git.
+- [ ] Configure the Supabase Site URL and allow the web and mobile return URLs used by the app (e.g. `slydevil://auth/callback`).
+
+### Connect Expo to Supabase Auth
+
+- [ ] Install the Supabase client and configure Expo with the project URL and publishable key.
+- [ ] Implement browser-based Google sign-in, handle the redirect on web and mobile, and support sign-out.
+- [ ] On first sign-in, collect a display name and create an `accounts` row using the Supabase user ID. Reuse it on subsequent sign-ins.
 - [ ] Keep users signed in across app restarts.
 - [ ] Let users view their account details.
 - [ ] Let users edit their account details.
-- [ ] Add password recovery.
+- [ ] Test first sign-in, returning users, cancellation, sign-out and session restoration on web, Android and iOS.
 
 ## 2. Build the lobby system
 
@@ -29,14 +42,7 @@ Run lint and typecheck before declaring any task done.
 - [ ] Determine the winners.
 - [ ] Add private role, night action, voting, and results screens.
 
-## First multiplayer milestone
-
-- [ ] Two players on separate devices can join the same room and see the lobby update.
-
-Get this working before implementing the full multiplayer game. It depends on
-the frontend lobby, backend room/session handling, and synchronized updates.
-
-## 6. Create the multiplayer backend
+## 4. Create the multiplayer backend
 
 - [ ] Move authoritative game state and rule execution onto the Node server.
 - [ ] Add room creation and joining with room codes.
@@ -46,26 +52,25 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Synchronize lobby changes and game turns across devices.
 - [ ] Support disconnects and reconnects.
 
-## 7. Connect MongoDB Atlas
+## 5. Connect the backend to Supabase PostgreSQL
 
-- [ ] Create a database user for the app.
-- [ ] Add the MongoDB driver to the backend.
-- [ ] Configure `MONGODB_URI` as a server environment variable; keep credentials out of source control.
-- [ ] Allow local development connections in Atlas.
+- [ ] Configure server-only Supabase credentials for the Node backend.
+- [ ] Verify Supabase access tokens and authorize room actions using the authenticated user ID.
 - [ ] Save and load rooms and game state.
 - [ ] Verify that games can resume after a server restart.
 
-## 8. Deploy to Render
+## 6. Deploy to Render
 
 - [ ] Update the Dockerfile to install dependencies and build the necessary files.
 - [ ] Test the container locally.
 - [ ] Deploy the backend as a Render Web Service.
 - [ ] Configure server environment variables.
-- [ ] Allow Render's outbound IP ranges in Atlas.
+- [ ] Add the deployed web origin in Google and update the Supabase Site URL and redirect allowlist.
+- [ ] Publish the Google OAuth app for external users and complete any required verification.
 - [ ] Configure the frontend to call the deployed API.
 - [ ] Choose Render or Expo EAS Hosting for the web frontend and deploy it.
 
-## 9. Test online
+## 7. Test online
 
 - [ ] Play a complete game using multiple devices.
 - [ ] Verify that roles and ballots stay private.
@@ -73,7 +78,14 @@ the frontend lobby, backend room/session handling, and synchronized updates.
 - [ ] Test refreshing, disconnecting, and rejoining.
 - [ ] Check server logs and database persistence.
 
-## 10. Build and release mobile apps
+## First multiplayer milestone
+
+- [ ] Two players on separate devices can join the same room and see the lobby update.
+
+Get this working before implementing the full multiplayer game. It depends on
+the frontend lobby, backend room/session handling, and synchronized updates.
+
+## 8. Build and release mobile apps
 
 - [ ] Configure Expo EAS Build.
 - [ ] Create Android and iOS testing builds.
@@ -121,7 +133,7 @@ Reference: [W3C WCAG 2.2 quick reference](https://www.w3.org/WAI/WCAG22/quickref
 
 - Planned frontend: Expo with React Native and TypeScript, targeting web and mobile.
 - Planned backend: Node.js on Render, deployed with Docker.
-- Planned database: MongoDB Atlas.
+- Planned database and authentication: Supabase PostgreSQL and Supabase Auth with Google sign-in.
 - Source history: Git, with a remote repository on GitHub.
 - Web hosting choice: pending (Render or Expo EAS Hosting).
 - Current prototype: shared-device browser game; game state lives in browser memory.

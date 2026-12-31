@@ -1,6 +1,7 @@
 import { View } from "react-native";
 import { ActionButton } from "../action-button";
 import { DataRow } from "../data-row";
+import { NavigationButton } from "../navigation-button";
 
 export function readyUp() {
 	return (
