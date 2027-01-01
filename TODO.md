@@ -6,16 +6,16 @@ Run lint and typecheck before declaring any task done.
 
 - [x] Create the Supabase project.
 - [x] Create a Google Cloud OAuth client.
-- [ ] Apply the [engine migration](supabase/migrations/20261230000000_engine.sql) in Supabase and verify the tables and row-level security policies.
-- [ ] Confirm Google Auth Platform branding, support email and external audience. Add test users while in testing mode.
-- [ ] Confirm the OAuth client is a Web application and add the Expo web origin (usually `http://localhost:8081`) to Authorized JavaScript origins.
-- [ ] Copy the callback URL from Supabase Authentication → Providers → Google into Google's Authorized redirect URIs.
-- [ ] Enable Google in Supabase, enter the client ID and secret, and save. Keep the secret out of Expo and Git.
-- [ ] Configure the Supabase Site URL and allow the web and mobile return URLs used by the app (e.g. `slydevil://auth/callback`).
+- [x] Apply the [engine migration](supabase/migrations/20261230000000_engine.sql) in Supabase and verify the tables and row-level security policies.
+- [x] Confirm Google Auth Platform branding, support email and external audience. Add test users while in testing mode.
+- [x] Confirm the OAuth client is a Web application and add the Expo web origin (usually `http://localhost:8081`) to Authorized JavaScript origins.
+- [x] Copy the callback URL from Supabase Authentication → Providers → Google into Google's Authorized redirect URIs.
+- [x] Enable Google in Supabase, enter the client ID and secret, and save. Keep the secret out of Expo and Git.
+- [x] Configure the Supabase Site URL and allow the web and mobile return URLs used by the app (e.g. `slydevil://auth/callback`).
 
 ### Connect Expo to Supabase Auth
 
-- [ ] Install the Supabase client and configure Expo with the project URL and publishable key.
+- [x] Install the Supabase client and configure Expo with the project URL and publishable key.
 - [ ] Implement browser-based Google sign-in, handle the redirect on web and mobile, and support sign-out.
 - [ ] On first sign-in, collect a display name and create an `accounts` row using the Supabase user ID. Reuse it on subsequent sign-ins.
 - [ ] Keep users signed in across app restarts.

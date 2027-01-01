@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="SlyDevilLogo.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.0935045"
+     inkscape:cx="-64.962841"
+     inkscape:cy="375.68584"
+     inkscape:window-width="3440"
+     inkscape:window-height="1377"
+     inkscape:window-x="-8"
+     inkscape:window-y="340"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:50.8px;line-height:1.25;font-family:'Vladimir Script';-inkscape-font-specification:'Vladimir Script';stroke-width:0.264583;fill:#ff0000;fill-opacity:1"
+       x="55.355743"
+       y="104.6451"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:semi-expanded;font-size:50.8px;font-family:'Goudy Old Style';-inkscape-font-specification:'Goudy Old Style Bold Semi-Expanded';stroke-width:0.264583;fill:#ff0000;fill-opacity:1"
+         x="55.355743"
+         y="104.6451">S</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="fill:#ff0000;stroke:#ff0000;stroke-width:0.313531"
+       id="path3"
+       inkscape:flatsided="true"
+       sodipodi:sides="3"
+       sodipodi:cx="60.431751"
+       sodipodi:cy="99.228958"
+       sodipodi:r1="6.5573153"
+       sodipodi:r2="3.6146417"
+       sodipodi:arg1="-2.0516836"
+       sodipodi:arg2="-1.0044861"
+       inkscape:rounded="1.0408341e-17"
+       inkscape:randomized="0"
+       d="m 57.39856,93.415342 9.584526,6.093604 -10.069479,5.253644 z"
+       inkscape:transform-center-x="-0.429106"
+       inkscape:transform-center-y="1.5919037"
+       transform="matrix(1.0536289,0,0,1.1031072,-3.8719471,-10.771463)" />
+    <path
+       sodipodi:type="star"
+       style="fill:#ff0000;stroke:#ff0000;stroke-width:0.313531"
+       id="path3-1"
+       inkscape:flatsided="true"
+       sodipodi:sides="3"
+       sodipodi:cx="59.652763"
+       sodipodi:cy="97.56768"
+       sodipodi:r1="6.5573153"
+       sodipodi:r2="3.6146417"
+       sodipodi:arg1="-2.0516836"
+       sodipodi:arg2="-1.0044861"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 56.619572,91.754064 9.584526,6.093604 -10.069479,5.253642 z"
+       inkscape:transform-center-x="-0.45805088"
+       inkscape:transform-center-y="0.08278854"
+       transform="matrix(0.66689585,-0.16506553,0.1947911,0.96109532,0.29192913,-12.50014)" />
+    <path
+       sodipodi:type="star"
+       style="fill:#ff0000;stroke:#ff0000;stroke-width:0.313531"
+       id="path3-1-2"
+       inkscape:flatsided="true"
+       sodipodi:sides="3"
+       sodipodi:cx="59.652763"
+       sodipodi:cy="97.56768"
+       sodipodi:r1="6.5573153"
+       sodipodi:r2="3.6146417"
+       sodipodi:arg1="-2.0516836"
+       sodipodi:arg2="-1.0044861"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 56.619572,91.754064 9.584526,6.093604 -10.069479,5.253642 z"
+       inkscape:transform-center-x="0.45805531"
+       inkscape:transform-center-y="0.08278854"
+       transform="matrix(-0.66689585,-0.16506553,-0.1947911,0.96109532,134.51618,-12.095694)" />
+  </g>
+</svg>
